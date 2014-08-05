@@ -1,5 +1,3 @@
-##BACKGROUND
-
 The Nextera mate pair libraries involve circularising large (up to 12kb with a median of ~4kb) DNA fragments with the junction adapter:
 
 ```

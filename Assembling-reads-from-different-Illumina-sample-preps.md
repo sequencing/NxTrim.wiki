@@ -4,8 +4,19 @@ To achieve higher coverage or contiguity, researchers often combine paired-end r
 
 In this knowledge base, we collect some recommendations and strategies to combine data from different Illumina sample preps.
 
-## Only paired-end reads
-Depending on the genome size, we recommend either [ABySS](http://www.bcgsc.ca/platform/bioinfo/software/abyss) or [SOAPdenovo](http://soap.genomics.org.cn/soapdenovo.html) for large genomes (>100Mb genome size) or [SPAdes](http://bioinf.spbau.ru/spades) (< 100Mb genome size).
+# Synthetic long reads and paired-end reads
 
-The papers on the assemblathon round [1](http://genome.cshlp.org/content/early/2011/09/16/gr.126599.111.abstract) and [2](http://www.ncbi.nlm.nih.gov/pubmed/23870653) provide further recommendations.
-##
+
+# Nextera mate pairs and paired-end reads
+Reads from the Nextera mate pair prep can be combined with either an existing draft assembler or paired-end reads.
+
+# Only paired-end reads
+For completeness, we mention this scenario as well. There are several open source assemblers and we would like to mention, in no particular order:
+* [ABySS](http://www.bcgsc.ca/platform/bioinfo/software/abyss)
+* [AllPathsLG](http://www.broadinstitute.org/software/allpaths-lg/blog/?page_id=12)
+* [SGA](https://github.com/jts/sga)
+* [SOAPdenovo](http://soap.genomics.org.cn/soapdenovo.html)
+
+These assemblers aim at large genomes (>100Mb and up to mammalian genomes). For smaller genomes, we recommand tools such as [velvet](https://www.ebi.ac.uk/~zerbino/velvet/) or [SPAdes](http://bioinf.spbau.ru/spades).
+
+The papers on the assemblathon [1](http://genome.cshlp.org/content/early/2011/09/16/gr.126599.111.abstract) and [2](http://www.ncbi.nlm.nih.gov/pubmed/23870653) and the [GAGE-B](http://bioinformatics.oxfordjournals.org/content/29/14/1718.full) competition provide further recommendations.

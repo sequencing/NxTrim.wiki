@@ -4,13 +4,13 @@ To achieve higher coverage or contiguity, researchers often combine paired-end r
 
 In this knowledge base, we collect some recommendations and strategies to combine data from different Illumina sample preps.
 
-# Synthetic long reads and paired-end reads
+### Synthetic long reads and paired-end reads
 
 
-# Nextera mate pairs and paired-end reads
+### Nextera mate pairs and paired-end reads
 Reads from the Nextera mate pair prep can be combined with either an existing draft assembler or paired-end reads.
 
-# Only paired-end reads
+### Only paired-end reads
 For completeness, we mention this scenario as well. There are several open source assemblers and we would like to mention, in no particular order:
 * [ABySS](http://www.bcgsc.ca/platform/bioinfo/software/abyss)
 * [AllPathsLG](http://www.broadinstitute.org/software/allpaths-lg/blog/?page_id=12)

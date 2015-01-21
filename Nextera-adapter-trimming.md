@@ -4,7 +4,7 @@ The Nextera mate pair libraries involve circularising large (up to 12kb with a m
     CTGTCTCTTATACACATCT+AGATGTGTATAAGAGACAG
 ```
 
-this circularised DNA is then fragmented again into smaller typical PE sized chunks (several hundred bp).  The chunks containing this adapter are then sequenced.  DNA on either side of the adapter sequence will be in Reverse-Forward orientation with a mate-pair insert size.  The can adapter occur (roughly) uniformly across the shorter fragment. We now enumerate the possible outcomes of the adapter location, note we use arbitrarily short read lengths for readability, in practice 2 x 151bp (or larger) lengths can be expected.
+this circularised DNA is then fragmented again into smaller typical PE sized chunks (several hundred bp).  The chunks containing this adapter are then sequenced.  DNA on either side of the adapter sequence will be in Reverse-Forward orientation with a mate-pair insert size.  The can adapter occurs (roughly) uniformly across the shorter fragment. We now enumerate the possible outcomes of the adapter location, note we use arbitrarily short read lengths for readability, in practice 2 x 151bp (or larger) lengths can be expected.
 
 
 For example we will commonly observe read-pairs containing the partial or whole adapter sequence (we use X to denote true DNA from the left of the adapter and Y for the right):

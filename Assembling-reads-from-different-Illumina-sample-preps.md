@@ -5,7 +5,11 @@ To achieve higher coverage or contiguity, researchers often combine paired-end r
 In this knowledge base, we collect some recommendations and strategies to combine data from different Illumina sample preps.
 
 ### Synthetic long reads and paired-end reads
-Synthetic long reads 
+The TruSeq synthetic long reads protocol generates highly accurate long-reads which can be used to improve a draft genome assembly. There are three possible scenarios:
+
+* Joint assembly of long and paired-end reads
+* Using long reads to QC an existing assembly
+* Scaffolding existing contigs with long reads
 
 ### Nextera mate pairs and paired-end reads
 We recommend to always remove adapters from Nextera mate pairs using [NxTrim](http://biorxiv.org/content/early/2014/08/06/007666).

@@ -7,7 +7,7 @@ In this knowledge base, we collect some recommendations and strategies to combin
 ### Synthetic long reads and paired-end reads
 The TruSeq synthetic long reads protocol generates highly accurate long-reads which can be used to improve a draft genome assembly. There are three possible scenarios:
 
-* Joint assembly of long and paired-end reads
+* [Joint assembly of long and paired-end reads](https://github.com/sequencing/NxTrim/wiki/Joint-assembly-of-synthetic-and-paired-end-reads)
 * Using long reads to QC an existing assembly
 * Scaffolding existing contigs with long reads
 

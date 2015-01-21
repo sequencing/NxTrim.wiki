@@ -1,3 +1,0 @@
-There is a lot of literature dealing with the problem of assembling whole genomes from Illumina's paired-end reads. They provide a cost-effective means to assemble draft genomes and many well-tested software tools are available.
-
-To achieve higher coverage or contiguity, researchers often combine paired-end reads with other Illumina read types such as [Nextera mate pairs](http://www.illumina.com/products/nextera-mate-pair-sample-prep-kit.html) or [synthetic long reads](http://www.illumina.com/products/truseq-synthetic-long-read-kit.html).

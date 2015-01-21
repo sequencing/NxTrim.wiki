@@ -10,19 +10,18 @@ Synthetic long reads
 ### Nextera mate pairs and paired-end reads
 We recommend to always remove adapters from Nextera mate pairs using [NxTrim](http://biorxiv.org/content/early/2014/08/06/007666).
 
-The [AllPathsLG](http://www.broadinstitute.org/software/allpaths-lg/blog/?page_id=12) has native support for Illumina's mate pairs. Its disadvantage is that it also requires overlapping paired-end reads and primarily aims at mammalian genomes.
+The [AllPathsLG](http://www.broadinstitute.org/software/allpaths-lg/blog/?page_id=12) assembler has native support for Illumina's mate pairs. It also requires overlapping paired-end reads and primarily aims at mammalian genomes.
 
 Assemblers such as [SPAdes](http://bioinf.spbau.ru/spades) or [velvet](https://www.ebi.ac.uk/~zerbino/velvet/) can assemble small genomes, up to a genome size of approx. 100Mb.
 
-For bacteria, we have [shown](http://biorxiv.org/content/early/2014/08/06/007666) that a single Nextera sample prep provides is often sufficient to achieve highly contiguous assemblies and no additional paired-end sequencing is required.
+For bacteria, we have [shown](http://biorxiv.org/content/early/2014/08/06/007666) that a single Nextera sample prep provides is sufficient to achieve highly contiguous assemblies and no additional paired-end sequencing is required.
 
 ### Only paired-end reads
-For completeness, we mention this scenario as well. There are several open source assemblers and we would like to mention, in no particular order:
+There are several open source assemblers to build draft assemblies from only paired-end reads and we would like to mention, in no particular order:
 * [ABySS](http://www.bcgsc.ca/platform/bioinfo/software/abyss)
-* [AllPathsLG](http://www.broadinstitute.org/software/allpaths-lg/blog/?page_id=12)
 * [SGA](https://github.com/jts/sga)
 * [SOAPdenovo](http://soap.genomics.org.cn/soapdenovo.html)
 
-These assemblers aim at large genomes (>100Mb and up to mammalian genomes). For smaller genomes, we recommand tools such as [velvet](https://www.ebi.ac.uk/~zerbino/velvet/) or [SPAdes](http://bioinf.spbau.ru/spades).
+These assemblers aim at large genomes (>100Mb and up to and including mammalian genomes). For smaller genomes, we recommend tools such as [velvet](https://www.ebi.ac.uk/~zerbino/velvet/) or [SPAdes](http://bioinf.spbau.ru/spades).
 
-The papers on the assemblathon [1](http://genome.cshlp.org/content/early/2011/09/16/gr.126599.111.abstract), [2](http://www.ncbi.nlm.nih.gov/pubmed/23870653) and the [GAGE-B](http://bioinformatics.oxfordjournals.org/content/29/14/1718.full) competition provide further recommendations.
+The literature on the assemblathon [1](http://genome.cshlp.org/content/early/2011/09/16/gr.126599.111.abstract), [2](http://www.ncbi.nlm.nih.gov/pubmed/23870653) and the [GAGE-B](http://bioinformatics.oxfordjournals.org/content/29/14/1718.full) competition provide further recommendations.

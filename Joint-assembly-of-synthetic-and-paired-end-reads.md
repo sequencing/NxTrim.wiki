@@ -1,3 +1,5 @@
-Have: synthetic and paired-end reads.
-For small genomes (<100Mb, depending on available RAM): use SPAdes for a joint assembly. Add long reads as trusted contigs.
-For large genomes: assemble paired-end reads using a short-read assembler such as SGA or ABySS. Feed paired-end contigs with long reads into Celera assembler.
+The key parameter is, as so often, the genome size:
+
+* For small genomes (<120Mb, depending on RAM available) you can use the SPAdes assembler to assemble the paired-end reads and add the synthetic long reads as trusted contigs (command line parameter "--trusted-contigs"). This can improve the NGA50 by a factor of 2x-3x.
+
+* For larger genomes, we recommend to assemble the paired-end reads using a short-read assembler such as SGA or ABySS first and then to co-assemble the resulting contigs and the synthetic long reads using an overlap assembler. We made good experiences using the Celera assembler.

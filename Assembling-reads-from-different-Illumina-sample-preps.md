@@ -1,4 +1,4 @@
-There is a lot of literature dealing with the problem of assembling whole genomes from Illumina's paired-end reads. They provide a cost-effective means to assemble draft genomes and many well-tested software tools are available.
+Illumina's paired-end reads provide a cost-effective means to assemble draft genomes and many well-tested software tools are available for this purpose.
 
 To achieve higher coverage or contiguity, researchers often combine paired-end reads with other Illumina read types such as [Nextera mate pairs](http://www.illumina.com/products/nextera-mate-pair-sample-prep-kit.html) or [synthetic long reads](http://www.illumina.com/products/truseq-synthetic-long-read-kit.html).
 
@@ -18,7 +18,7 @@ The [AllPathsLG](http://www.broadinstitute.org/software/allpaths-lg/blog/?page_i
 
 Assemblers such as [SPAdes](http://bioinf.spbau.ru/spades) or [velvet](https://www.ebi.ac.uk/~zerbino/velvet/) can assemble small genomes, up to a genome size of approx. 100Mb.
 
-For bacteria, we have [shown](http://biorxiv.org/content/early/2014/08/06/007666) that a single Nextera sample prep provides is sufficient to achieve highly contiguous assemblies and no additional paired-end sequencing is required.
+For bacteria, we have [shown](http://biorxiv.org/content/early/2014/08/06/007666) that a single Nextera sample prep is sufficient to achieve highly contiguous assemblies and no additional paired-end sequencing is required.
 
 ### Only paired-end reads
 There are several open source assemblers to build draft assemblies from only paired-end reads and we would like to mention, in no particular order:

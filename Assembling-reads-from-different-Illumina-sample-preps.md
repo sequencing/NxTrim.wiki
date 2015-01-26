@@ -9,7 +9,7 @@ The TruSeq synthetic long reads protocol generates highly accurate long-reads wh
 
 * [Joint assembly of long and paired-end reads](https://github.com/sequencing/NxTrim/wiki/Joint-assembly-of-synthetic-and-paired-end-reads)
 * [Using long reads to QC an existing assembly](https://github.com/sequencing/NxTrim/wiki/Using-synthetic-long-reads-to-QC-a-de-novo-assembly)
-* Scaffolding existing contigs with long reads
+* [Scaffolding existing contigs with long reads](https://github.com/sequencing/NxTrim/wiki/Scaffolding-existing-contigs-with-long-reads)
 
 ### Nextera mate pairs and paired-end reads
 We recommend to always remove adapters from Nextera mate pairs using [NxTrim](http://biorxiv.org/content/early/2014/08/06/007666).

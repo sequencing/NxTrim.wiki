@@ -16,3 +16,4 @@ to the following:
 
     $global{"cnsMinFrags"}                 = 500;
 
+© 2015 Illumina, Inc. All rights reserved.

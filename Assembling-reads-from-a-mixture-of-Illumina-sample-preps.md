@@ -30,4 +30,4 @@ These assemblers aim at large genomes (>100Mb and up to and including mammalian 
 
 The literature on the assemblathon [1](http://genome.cshlp.org/content/early/2011/09/16/gr.126599.111.abstract), [2](http://www.ncbi.nlm.nih.gov/pubmed/23870653) and the [GAGE-B](http://bioinformatics.oxfordjournals.org/content/29/14/1718.full) competition provide further recommendations.
 
-© 2012 Illumina, Inc. All rights reserved.
+© 2015 Illumina, Inc. All rights reserved.

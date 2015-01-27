@@ -45,3 +45,4 @@ Clearly the artificial DNA sequence in the adapter needs to be removed before an
 	3. PE: Paired-end (short insert, FR orientation)
 	4. SE: Single read (read has no mate)
 
+© 2015 Illumina, Inc. All rights reserved.

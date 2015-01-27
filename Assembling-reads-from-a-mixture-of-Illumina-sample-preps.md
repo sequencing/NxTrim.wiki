@@ -29,3 +29,5 @@ There are several open source assemblers to build draft assemblies from only pai
 These assemblers aim at large genomes (>100Mb and up to and including mammalian genomes). For smaller genomes, we recommend tools such as [velvet](https://www.ebi.ac.uk/~zerbino/velvet/) or [SPAdes](http://bioinf.spbau.ru/spades).
 
 The literature on the assemblathon [1](http://genome.cshlp.org/content/early/2011/09/16/gr.126599.111.abstract), [2](http://www.ncbi.nlm.nih.gov/pubmed/23870653) and the [GAGE-B](http://bioinformatics.oxfordjournals.org/content/29/14/1718.full) competition provide further recommendations.
+
+© 2012 Illumina, Inc. All rights reserved.

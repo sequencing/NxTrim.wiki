@@ -6,5 +6,7 @@ To obtain an estimate of the location of errors in the assembly, we recommend us
 
 In addition, MUMmer's SNP detection [workflow](http://mummer.sourceforge.net/manual/#snpdetection) workflow can detect SNPs and small indels in the alignment of long reads against a reference. 
 
+© 2015 Illumina, Inc. All rights reserved.
+
 
 

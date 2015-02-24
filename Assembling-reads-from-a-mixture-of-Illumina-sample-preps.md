@@ -21,7 +21,7 @@ Assemblers such as [SPAdes](http://bioinf.spbau.ru/spades) or [velvet](https://w
 For bacteria, we have [shown](http://bioinformatics.oxfordjournals.org/content/early/2015/02/05/bioinformatics.btv057.abstract) that a single Nextera sample prep is sufficient to achieve highly contiguous assemblies and no additional paired-end sequencing is required.
 
 ### Only paired-end reads
-There are several open source assemblers to build draft assemblies from only paired-end reads (in no particular order):
+There are several open source assemblers to build draft assemblies only from paired-end reads (in no particular order):
 * [ABySS](http://www.bcgsc.ca/platform/bioinfo/software/abyss)
 * [SGA](https://github.com/jts/sga)
 * [SOAPdenovo](http://soap.genomics.org.cn/soapdenovo.html)

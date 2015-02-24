@@ -12,13 +12,13 @@ The TruSeq synthetic long reads protocol generates highly accurate long-reads wh
 * [Scaffolding existing contigs with long reads](https://github.com/sequencing/NxTrim/wiki/Scaffolding-existing-contigs-with-long-reads)
 
 ### Nextera mate pairs and paired-end reads
-We recommend to always remove adapters from Nextera mate pairs using [NxTrim](http://biorxiv.org/content/early/2014/08/06/007666).
+We recommend to always remove adapters from Nextera mate pairs using [NxTrim](http://bioinformatics.oxfordjournals.org/content/early/2015/02/05/bioinformatics.btv057.abstract).
 
 The [AllPathsLG](http://www.broadinstitute.org/software/allpaths-lg/blog/?page_id=12) assembler has native support for Illumina's mate pairs. It also requires overlapping paired-end reads and primarily aims at mammalian genomes.
 
 Assemblers such as [SPAdes](http://bioinf.spbau.ru/spades) or [velvet](https://www.ebi.ac.uk/~zerbino/velvet/) can assemble small genomes, up to a genome size of approx. 100Mb.
 
-For bacteria, we have [shown](http://biorxiv.org/content/early/2014/08/06/007666) that a single Nextera sample prep is sufficient to achieve highly contiguous assemblies and no additional paired-end sequencing is required.
+For bacteria, we have [shown](http://bioinformatics.oxfordjournals.org/content/early/2015/02/05/bioinformatics.btv057.abstract) that a single Nextera sample prep is sufficient to achieve highly contiguous assemblies and no additional paired-end sequencing is required.
 
 ### Only paired-end reads
 There are several open source assemblers to build draft assemblies from only paired-end reads (in no particular order):

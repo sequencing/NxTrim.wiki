@@ -12,7 +12,7 @@ The TruSeq synthetic long reads protocol generates highly accurate long-reads wh
 * [Scaffolding existing contigs with long reads](https://github.com/sequencing/NxTrim/wiki/Scaffolding-existing-contigs-with-long-reads)
 
 ### Nextera mate pairs and paired-end reads
-We recommend to always remove adapters from Nextera mate pairs using [NxTrim](http://bioinformatics.oxfordjournals.org/content/early/2015/02/05/bioinformatics.btv057.abstract).
+We recommend to always remove adapters from Nextera mate pairs using [NxTrim](http://bioinformatics.oxfordjournals.org/content/early/2015/02/05/bioinformatics.btv057.abstract). This page contains an explanation of the [process](https://github.com/sequencing/NxTrim/wiki/Nextera-adapter-trimming).
 
 The [AllPathsLG](http://www.broadinstitute.org/software/allpaths-lg/blog/?page_id=12) assembler has native support for Illumina's mate pairs. It also requires overlapping paired-end reads and primarily aims at mammalian genomes.
 

@@ -1,6 +1,6 @@
 As of version 8.3rc1, the Celera assembler contains native support for TruSeq synthetic reads. We recommend to use fastqToCA as follows:
 
-fastqToCA -libraryname synthetic-reads -technology moleculo -type sanger -reads reads.fastq > long-reads.frg
+    fastqToCA -libraryname synthetic-reads -technology moleculo -type sanger -reads reads.fastq > long-reads.frg
 
 The maximum supported read length is set to 37.7Kb. This is enough if you're assembling only synthetic long reads. But if you are performing a hybrid assembly of synthetic reads and draft contigs from a paired-end assembly, we recommend increasing this even further:
 

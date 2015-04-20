@@ -6,7 +6,28 @@ For larger genomes (>100Mb), we recommend to assemble the paired-end reads using
 
 An example for such a co-assembly pipeline is as follows:
 
-    abyss-pe name=Neurospora k=64 in='Neurospora_S1_L001_R1_001.downsampled.fastq    Neurospora_S1_L001_R2_001.downsampled.fastq'
+Step 1: create paired-contigs using the abyss assembler 
+
+    abyss-pe name=wg.assembly k=64 in='read1.fastq read2.fastq'
+
+The k-mer length k is an important parameter to tweak, usually values around 50-70 give good results for paired-end reads.
+
+Step 2: Create .frg (Celera representation of a sequencing library) files for each input fastq
+
+   fastqToCA -reads synthetic.reads.fq.gz -libraryname lib1 -technology moleculo > synthetic.reads.frg
+
+Step 3: Create a spec file for the Celera assembler by following this [example](http://wgs-assembler.sourceforge.net/wiki/index.php/SpecFiles)
+
+Step 4: Run the celera assembler 
+    
+    runCA -d assembly.out.dir -p assembly.prefix -s spec.file
+
+
+
+
+ 
+
+
 
 
 © 2015 Illumina, Inc. All rights reserved.

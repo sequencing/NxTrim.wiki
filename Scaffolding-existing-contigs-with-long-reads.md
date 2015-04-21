@@ -8,4 +8,10 @@ R1      2064    15717   1       60      1722H956M       *       0       0       
 
 The long read R1 maps to two contigs with the id 3733 and 15717, respectively and can be used to link them into a scaffold.
 
+Although it is written for PacBio sequencing reads, SSPACE-LongRead has been shown to work for TruSeq synthetic reads as well:
+
+http://www.biomedcentral.com/1471-2105/15/211
+
+It iteratively merge draft contigs and long reads, using the long reads as a template.
+
 © 2015 Illumina, Inc. All rights reserved.

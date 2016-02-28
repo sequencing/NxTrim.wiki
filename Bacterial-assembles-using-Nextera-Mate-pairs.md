@@ -47,7 +47,7 @@ The NGA50 metric for each library is in the below table. The assemblies are quit
 
 ###Increasing coverage for better assemblies
 
-Some of the libraries have quite low coverage, indeed, the purpose of this experiment was to see how many bugs we could cram onto one flowcell and still obtain respectable assemblies for.  We might be able to further improve assemblies by combining the libraries and hence doubling the coverage. I tried doing this with SPAdes in two different ways.
+Some of the libraries have quite low coverage. Indeed, the purpose of this experiment was to see how many bugs we could cram onto one flowcell and still obtain respectable assemblies.  We might be able to further improve assemblies by combining the libraries and hence doubling the coverage. I tried doing this with SPAdes in two different ways.
 
 **A: Treating all read pairs as definite mate-pairs:** this is the same as before, we treat the uncertain read pairs the same as the known mate-pairs. The risk with this approach is that some of the unknowns may in fact be paired-end.
 ```

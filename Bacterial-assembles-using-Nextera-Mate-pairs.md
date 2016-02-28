@@ -24,25 +24,25 @@ The NGA50 metric for each library is in the below table. The assemblies are quit
 
 <table>
 <tr> <th></th><th></th><th colspan="3">Velvet</th><th colspan="3">SPAdes</th>
-<tr> <th>Sample</th> <th>Coverage</th> <th>k-mer</th> <th>Scaffold NGA50</th> <th>Contig NGA50</th> <th>k-mer</th> <th>Scaffold NGA50</th> <th>Contig NGA50</th> </tr>
-<tr><td rowspan="2">Bacillus cereus ATCC 10987</td> <td>19.97</td> <td>53</td> <td>602</td> <td>80</td> <td>21,33,55,77</td> <td>1201</td> <td>578</td> </tr>
-<tr> <td>22.69</td> <td>53</td> <td>1695</td> <td>106</td> <td>21,33,55,77</td> <td>1514</td> <td>582</td> </tr>
-<tr><td rowspan="2">Escherichia coli K-12 DH10B</td> <td>40.58</td> <td>61</td> <td>1034</td> <td>210</td> <td>21,33,55,77</td> <td>700</td> <td>459</td> </tr>
-<tr> <td>29.47</td> <td>63</td> <td>1430</td> <td>166</td> <td>21,33,55,77</td> <td>698</td> <td>425</td> </tr>
-<tr><td rowspan="2">Escherichia coli K-12 MG1655</td> <td>28.63</td> <td>61</td> <td>2809</td> <td>203</td> <td>21,33,55,77</td> <td>651</td> <td>487</td> </tr>
-<tr> <td>30.23</td> <td>57</td> <td>1718</td> <td>192</td> <td>21,33,55,77</td> <td>694</td> <td>530</td> </tr>
-<tr><td rowspan="2">Listeria monocytogenes</td> <td>57.88</td> <td>97</td> <td>2195</td> <td>1578</td> <td>21,33,55,77</td> <td>1497</td> <td>1497</td> </tr>
-<tr> <td>45.24</td> <td>81</td> <td>2927</td> <td>2424</td> <td>21,33,55,77</td> <td>1496</td> <td>1496</td> </tr>
-<tr><td rowspan="2">Meiothermus ruber DSM 1279</td> <td>45.79</td> <td>79</td> <td>2117</td> <td>260</td> <td>21,33,55,77</td> <td>724</td> <td>724</td> </tr>
-<tr> <td>40.81</td> <td>63</td> <td>1487</td> <td>203</td> <td>21,33,55,77</td> <td>1379</td> <td>1379</td> </tr>
-<tr><td rowspan="2">Pedobacter heparinus DSM 2366</td> <td>30.34</td> <td>71</td> <td>3348</td> <td>334</td> <td>21,33,55,77</td> <td>1264</td> <td>959</td> </tr>
-<tr> <td>22.89</td> <td>53</td> <td>2809</td> <td>291</td> <td>21,33,55,77</td> <td>957</td> <td>902</td> </tr>
-<tr><td rowspan="2">Klebsiella pneumoniae  MGH 78578</td> <td>27.66</td> <td>61</td> <td>4107</td> <td>169</td> <td>21,33,55,77</td> <td>643</td> <td>377</td> </tr>
-<tr> <td>24.97</td> <td>59</td> <td>1319</td> <td>176</td> <td>21,33,55,77</td> <td>579</td> <td>357</td> </tr>
-<tr><td rowspan="2">Rhodobacter sphaeroides 2.4.1</td> <td>32.52</td> <td>53</td> <td>2737</td> <td>201</td> <td>21,33,55,77</td> <td>3182</td> <td>617</td> </tr>
-<tr> <td>37.87</td> <td>63</td> <td>3185</td> <td>267</td> <td>21,33,55,77</td> <td>3183</td> <td>699</td> </tr>
-<tr><td rowspan="2">Mycobacterium tuberculosis H37Ra</td> <td>39.14</td> <td>71</td> <td>239</td> <td>81</td> <td>21,33,55,77</td> <td>258</td> <td>143</td> </tr>
-<tr> <td>32.57</td> <td>53</td> <td>171</td> <td>84</td> <td>21,33,55,77</td> <td>186</td> <td>145</td> </tr>
+<tr> <th>Sample</th> <th>Coverage</th> <th>k-mer</th> <th>Scaffold NGA50</th> <th>Contig NGA50</th> <th>Scaffold NGA50</th> <th>Contig NGA50</th> </tr>
+<tr><td rowspan="2">Bacillus cereus ATCC 10987</td> <td>19.97</td> <td>53</td> <td>602</td> <td>80</td> <td>1201</td> <td>578</td> </tr>
+<tr> <td>22.69</td> <td>53</td> <td>1695</td> <td>106</td> <td>1514</td> <td>582</td> </tr>
+<tr><td rowspan="2">Escherichia coli K-12 DH10B</td> <td>40.58</td> <td>61</td> <td>1034</td> <td>210</td> <td>700</td> <td>459</td> </tr>
+<tr> <td>29.47</td> <td>63</td> <td>1430</td> <td>166</td> <td>698</td> <td>425</td> </tr>
+<tr><td rowspan="2">Escherichia coli K-12 MG1655</td> <td>28.63</td> <td>61</td> <td>2809</td> <td>203</td> <td>651</td> <td>487</td> </tr>
+<tr> <td>30.23</td> <td>57</td> <td>1718</td> <td>192</td> <td>694</td> <td>530</td> </tr>
+<tr><td rowspan="2">Listeria monocytogenes</td> <td>57.88</td> <td>97</td> <td>2195</td> <td>1578</td> <td>1497</td> <td>1497</td> </tr>
+<tr> <td>45.24</td> <td>81</td> <td>2927</td> <td>2424</td> <td>1496</td> <td>1496</td> </tr>
+<tr><td rowspan="2">Meiothermus ruber DSM 1279</td> <td>45.79</td> <td>79</td> <td>2117</td> <td>260</td> <td>724</td> <td>724</td> </tr>
+<tr> <td>40.81</td> <td>63</td> <td>1487</td> <td>203</td> <td>1379</td> <td>1379</td> </tr>
+<tr><td rowspan="2">Pedobacter heparinus DSM 2366</td> <td>30.34</td> <td>71</td> <td>3348</td> <td>334</td> <td>1264</td> <td>959</td> </tr>
+<tr> <td>22.89</td> <td>53</td> <td>2809</td> <td>291</td> <td>957</td> <td>902</td> </tr>
+<tr><td rowspan="2">Klebsiella pneumoniae  MGH 78578</td> <td>27.66</td> <td>61</td> <td>4107</td> <td>169</td> <td>643</td> <td>377</td> </tr>
+<tr> <td>24.97</td> <td>59</td> <td>1319</td> <td>176</td> <td>579</td> <td>357</td> </tr>
+<tr><td rowspan="2">Rhodobacter sphaeroides 2.4.1</td> <td>32.52</td> <td>53</td> <td>2737</td> <td>201</td> <td>3182</td> <td>617</td> </tr>
+<tr> <td>37.87</td> <td>63</td> <td>3185</td> <td>267</td> <td>3183</td> <td>699</td> </tr>
+<tr><td rowspan="2">Mycobacterium tuberculosis H37Ra</td> <td>39.14</td> <td>71</td> <td>239</td> <td>81</td> <td>258</td> <td>143</td> </tr>
+<tr> <td>32.57</td> <td>53</td> <td>171</td> <td>84</td> <td>186</td> <td>145</td> </tr>
 </table>
 
 ###Increasing coverage for better assemblies

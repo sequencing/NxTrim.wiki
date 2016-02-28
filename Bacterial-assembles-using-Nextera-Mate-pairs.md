@@ -61,7 +61,7 @@ spades.py -t 10 -o EcMG-merged.v2 --hqmp1-12 EcMG1.mp.fastq.gz --hqmp2-12 EcMG2.
 
 SPAdes configuration A performs better than configuration B on this data with 7/9 samples having higher contig NGA50. These libraries have very low rates of paired end contamination, your mileage may vary.
 
-The higher coverage substantially improves the assemblies in all cases. Notably 3/9 of the samples have contig NGA50s greater than 1Mbp now (previously only listeria had this property) and all samples (except TB) have NGA50s greater than 500kbp (only 4/9 in the lower coverage setting had this property consistently). 
+The higher coverage substantially improves the assemblies in all cases. Notably 3/9 of the samples have contig NGA50s greater than 1Mbp now (previously only listeria had this property) and all samples (except TB) have NGA50s greater than 500kbp (only 5/9 in the lower coverage setting had this property consistently). 
 
 <table>
 <tr> <th></th><th></th><th colspan="2">SPAdes A</th><th colspan="2">SPAdes B</th>

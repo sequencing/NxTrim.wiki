@@ -1,4 +1,4 @@
-These are some assembly results for 9 common bacteria with 2 repeated libraries of each sample (so 18 libraries in total), all sequenced in a single multiplexed MiSeq run.  I tried assembling them with both [Velvet 1.2.10](https://www.ebi.ac.uk/~zerbino/velvet/) and [SPAdes 3.7.0](http://bioinf.spbau.ru/spades). Adapter trimming was performed with nxtrim v0.4.0. The data are available here https://basespace.illumina.com/s/TXv32Ve6wTl9 (free registration required).
+These are some assembly results for 9 common bacteria with 2 repeated libraries of each sample (so 18 libraries in total), all sequenced in a single multiplexed MiSeq run.  I tried assembling them with both [Velvet 1.2.10](https://www.ebi.ac.uk/~zerbino/velvet/) and [SPAdes 3.7.0](http://bioinf.spbau.ru/spades). Adapter trimming was performed with nxtrim v0.4.0. The data are available here https://basespace.illumina.com/s/TXv32Ve6wTl9 (free registration required). I evaluated the assembles with [QUAST 3.2](http://bioinf.spbau.ru/quast).
 
 Velvet commands were:
 ```
@@ -16,7 +16,7 @@ spades.py -t 10 --hqmp1-12 EcMG1.allmp.fastq.gz -o EcMG1-spades
 ```
 SPAdes cleverly assembles using multiple k-mer sizes, meaning parameter selection is not required.
 
-I evaluated the assembles with [QUAST 3.2](http://bioinf.spbau.ru/quast). The NGA50 metric for each library is in the below table. The assemblies are quite nice, having correct contigs in the 100s of kb (and sometimes over a megabase). Notably SPAdes produces far larger contigs than Velvet.
+The NGA50 metric for each library is in the below table. The assemblies are quite nice, having correct contigs in the 100s of kb (and sometimes over a megabase). Notably SPAdes produces far larger contigs than Velvet.
 
 <table>
 <tr> <th></th><th></th><th colspan="3">Velvet</th><th colspan="3">SPAdes</th>
@@ -40,6 +40,8 @@ I evaluated the assembles with [QUAST 3.2](http://bioinf.spbau.ru/quast). The NG
 <tr><td rowspan="2">Mycobacterium tuberculosis H37Ra</td> <td>39.14</td> <td>71</td> <td>239</td> <td>81</td> <td>21,33,55,77</td> <td>258</td> <td>143</td> </tr>
 <tr> <td>32.57</td> <td>53</td> <td>171</td> <td>84</td> <td>21,33,55,77</td> <td>186</td> <td>145</td> </tr>
 </table>
+
+##Increasing coverage for better assemblies
 
 Some of the libraries have quite low coverage, indeed, the purpose of this experiment was to see how many bugs we could cram onto one flowcell and still obtain respectable assemblies for.  We might be able to further improve assemblies by combining the libraries and hence doubling the coverage. I tried doing this with SPAdes in two different ways.
 
@@ -70,3 +72,16 @@ The higher coverage substantially improves the assemblies in all cases. Notably 
 <tr><td>Rhodobacter sphaeroides 2.4.1</td> <td>70.39</td> <td>3183</td> <td>3183</td> <td>3180</td> <td>461</td> </tr>
 <tr><td>Mycobacterium tuberculosis H37Ra</td> <td>71.71</td> <td>186</td> <td>161</td> <td>198</td> <td>185</td> </tr>
 </table>
+
+##References
+SPAdes:
+[Bankevich, Anton, et al. "SPAdes: a new genome assembly algorithm and its applications to single-cell sequencing." Journal of Computational Biology 19.5 (2012): 455-477.](http://online.liebertpub.com/doi/abs/10.1089/cmb.2012.0021)
+SPAdes mate-pair assembly publication:
+[Prjibelski, Andrey D., et al. "ExSPAnder: a universal repeat resolver for DNA fragment assembly." Bioinformatics 30.12 (2014): i293-i301.](http://bioinformatics.oxfordjournals.org/content/30/12/i293.full)
+
+Velvet papers:
+[Zerbino, Daniel R., and Ewan Birney. "Velvet: algorithms for de novo short read assembly using de Bruijn graphs." Genome research 18.5 (2008): 821-829.](http://genome.cshlp.org/content/18/5/821.full)
+[Zerbino, Daniel R., et al. "Pebble and rock band: heuristic resolution of repeats and scaffolding in the velvet short-read de novo assembler." PloS one 4.12 (2009): e8407.](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0008407)
+
+NxTrim:
+[O’Connell, Jared, et al. "NxTrim: optimized trimming of Illumina mate pair reads." Bioinformatics 31.12 (2015): 2035-2037.](http://bioinformatics.oxfordjournals.org/content/31/12/2035.abstract)

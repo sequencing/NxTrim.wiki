@@ -18,7 +18,7 @@ nxtrim  -1 EcMG1_R1.fastq.gz -2  EcMG1_R2.fastq.gz -O EcMG1 --justmp
 cat EcMG1.unknown.fastq.gz EcMG1.mp.fastq.gz > EcMG1.allmp.fastq.gz
 spades.py -t 10 --hqmp1-12 EcMG1.allmp.fastq.gz -o EcMG1-spades
 ```
-SPAdes cleverly assembles using multiple k-mer sizes, meaning parameter selection is not required.
+SPAdes cleverly assembles using multiple k-mer sizes (default 21,33,55,77) meaning parameter selection is not required.
 
 The NGA50 metric for each library is in the below table. The assemblies are quite nice, having correct contigs in the 100s of kb (and sometimes over a megabase). Notably SPAdes produces far larger contigs than Velvet.
 

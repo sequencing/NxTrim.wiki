@@ -59,7 +59,7 @@ spades.py -t 10 -o EcMG-merged.v1 --hqmp1-12 EcMG1.allmp.fastq.gz --hqmp2-12 EcM
 spades.py -t 10 -o EcMG-merged.v2 --hqmp1-12 EcMG1.mp.fastq.gz --hqmp2-12 EcMG2.mp.fastq.gz --s1 EcMG1.unknown.fastq.gz --s2 EcMG2.unknown.fastq.gz
 ```
 
-SPAdes configuration A performs better than configuration B on this data with 7/9 samples having higher contig NGA50. These libraries have very low rates of paired end contamination, your mileage may vary. The higher coverage improves some of the assemblies, but not all, and the improvements are not dramatic. Surprisingly, it looks like you can get away with 30X for assemblies.
+SPAdes configuration A performs better than configuration B on this data with 7/9 samples having higher contig NGA50. These libraries have very low rates of paired end contamination, your mileage may vary. The higher coverage improves some of the assemblies, but not all, and the improvements are not dramatic. It looks like you can get away with ~30X for assemblies.
 
 <table>
 <tr> <th></th><th></th><th colspan="2">SPAdes A</th><th colspan="2">SPAdes B</th>

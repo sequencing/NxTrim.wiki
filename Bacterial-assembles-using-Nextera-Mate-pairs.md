@@ -41,7 +41,7 @@ The NGA50 metric for each library is in the below table. The assemblies are quit
 <tr> <td>32.57</td> <td>53</td> <td>171</td> <td>84</td> <td>21,33,55,77</td> <td>186</td> <td>145</td> </tr>
 </table>
 
-##Increasing coverage for better assemblies
+###Increasing coverage for better assemblies
 
 Some of the libraries have quite low coverage, indeed, the purpose of this experiment was to see how many bugs we could cram onto one flowcell and still obtain respectable assemblies for.  We might be able to further improve assemblies by combining the libraries and hence doubling the coverage. I tried doing this with SPAdes in two different ways.
 
@@ -73,15 +73,22 @@ The higher coverage substantially improves the assemblies in all cases. Notably 
 <tr><td>Mycobacterium tuberculosis H37Ra</td> <td>71.71</td> <td>186</td> <td>161</td> <td>198</td> <td>185</td> </tr>
 </table>
 
-##References
+###References
+
 SPAdes:
+
 [Bankevich, Anton, et al. "SPAdes: a new genome assembly algorithm and its applications to single-cell sequencing." Journal of Computational Biology 19.5 (2012): 455-477.](http://online.liebertpub.com/doi/abs/10.1089/cmb.2012.0021)
+
 SPAdes mate-pair assembly publication:
+
 [Prjibelski, Andrey D., et al. "ExSPAnder: a universal repeat resolver for DNA fragment assembly." Bioinformatics 30.12 (2014): i293-i301.](http://bioinformatics.oxfordjournals.org/content/30/12/i293.full)
 
 Velvet papers:
+
 [Zerbino, Daniel R., and Ewan Birney. "Velvet: algorithms for de novo short read assembly using de Bruijn graphs." Genome research 18.5 (2008): 821-829.](http://genome.cshlp.org/content/18/5/821.full)
+
 [Zerbino, Daniel R., et al. "Pebble and rock band: heuristic resolution of repeats and scaffolding in the velvet short-read de novo assembler." PloS one 4.12 (2009): e8407.](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0008407)
 
 NxTrim:
+
 [O’Connell, Jared, et al. "NxTrim: optimized trimming of Illumina mate pair reads." Bioinformatics 31.12 (2015): 2035-2037.](http://bioinformatics.oxfordjournals.org/content/31/12/2035.abstract)

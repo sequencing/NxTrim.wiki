@@ -1,4 +1,4 @@
-[Nextera Mate-Pair Libraries](http://www.illumina.com/products/nextera-mate-pair-sample-prep-kit.html) are a popular assay for scaffolding genome assemblies. They can also be used as a standalone single assay (without the need for a separate paired-end library) to generate very nice assemblies.  
+[Nextera Mate-Pair Libraries](http://www.illumina.com/products/nextera-mate-pair-sample-prep-kit.html) are a popular assay for scaffolding genome assemblies. They can also be used as a standalone single assay to generate very nice assemblies (without the need for a separate paired-end library).
 
 These are some assembly results for 9 common bacteria with 2 repeated libraries of each sample (so 18 libraries in total), all sequenced in a single multiplexed MiSeq run.  I tried assembling them with both [Velvet 1.2.10](https://www.ebi.ac.uk/~zerbino/velvet/) and [SPAdes 3.7.0](http://bioinf.spbau.ru/spades). Adapter trimming was performed with nxtrim v0.4.0. The data are available here https://basespace.illumina.com/s/TXv32Ve6wTl9 (free registration required). I evaluated the assembles with [QUAST 3.2](http://bioinf.spbau.ru/quast).
 

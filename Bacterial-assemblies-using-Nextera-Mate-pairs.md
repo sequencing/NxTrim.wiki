@@ -2,7 +2,7 @@
 
 These are some assembly results for 9 common bacteria with 2 repeated libraries of each sample (so 18 libraries in total), all sequenced in a single multiplexed MiSeq run.  I tried assembling them with both [Velvet 1.2.10](https://www.ebi.ac.uk/~zerbino/velvet/) and [SPAdes 3.7.0](http://bioinf.spbau.ru/spades). Adapter trimming was performed with nxtrim v0.4.0. The data are available here https://basespace.illumina.com/s/TXv32Ve6wTl9 (free registration required). I evaluated the assembles with [QUAST 3.2](http://bioinf.spbau.ru/quast).
 
-###Lower-coverage, high throughput example
+### Lower-coverage, high throughput example
 
 Velvet commands were:
 ```
@@ -45,7 +45,7 @@ The NGA50 metric for each library is in the below table. The assemblies are quit
 <tr> <td>32.57</td> <td>53</td> <td>171</td> <td>84</td> <td>186</td> <td>145</td> </tr>
 </table>
 
-###Increasing coverage for better assemblies
+### Increasing coverage for better assemblies
 
 Some of the libraries have quite low coverage. Indeed, the purpose of this experiment was to see how many bugs we could cram onto one flowcell and still obtain respectable assemblies.  We might be able to further improve assemblies by combining the libraries and hence doubling the coverage. I tried doing this with SPAdes in two different ways.
 
@@ -75,7 +75,7 @@ SPAdes configuration A performs better than configuration B on this data with 7/
 <tr><td>Mycobacterium tuberculosis H37Ra</td> <td>71.71</td> <td>186</td> <td>161</td> <td>198</td> <td>185</td> </tr>
 </table>
 
-###References
+### References
 
 SPAdes:
 
